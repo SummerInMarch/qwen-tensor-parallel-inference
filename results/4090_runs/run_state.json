@@ -1,0 +1,2226 @@
+{
+  "created_at": "2026-12-22 22:27:31",
+  "tasks": {
+    "t4_32b_tp4": {
+      "task_id": "t4_32b_tp4",
+      "need_gpus": 4,
+      "topo": "same_numa",
+      "model": "Qwen2.5-32B-Instruct",
+      "status": "done",
+      "retries": 0,
+      "contaminated_retries": 0,
+      "runs": [
+        {
+          "gpus": [
+            1,
+            3,
+            6,
+            7
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_32b_tp4_engine_mixed",
+          "placeholders_at_start": {
+            "1": [
+              {
+                "pid": 2269088,
+                "used_mib": 386
+              }
+            ],
+            "3": [
+              {
+                "pid": 2271777,
+                "used_mib": 386
+              }
+            ],
+            "6": [
+              {
+                "pid": 2261326,
+                "used_mib": 386
+              }
+            ]
+          },
+          "started_at": "2026-12-24 08:08:51",
+          "ended_at": "2026-12-24 08:15:22",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": false,
+          "intruders": [],
+          "log": "<DATA_DIR>/results/task_logs/t4_32b_tp4_20261224_080851.log"
+        }
+      ]
+    },
+    "t4_14b_tp4": {
+      "task_id": "t4_14b_tp4",
+      "need_gpus": 4,
+      "topo": "prefer_same_numa",
+      "model": "Qwen2.5-14B-Instruct",
+      "status": "failed",
+      "retries": 0,
+      "contaminated_retries": 0,
+      "runs": [
+        {
+          "gpus": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp4_engine_mixed",
+          "placeholders_at_start": {
+            "6": [
+              {
+                "pid": 719631,
+                "used_mib": 484
+              }
+            ]
+          },
+          "started_at": "2026-12-25 05:00:43",
+          "ended_at": "2026-12-25 05:00:55",
+          "returncode": 1,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-25 05:00:53",
+              "gpu": 6,
+              "pid": 719631,
+              "used_mib": 10968
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t4_14b_tp4_20261225_050043.log"
+        },
+        {
+          "gpus": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp4_engine_mixed_clean2",
+          "placeholders_at_start": {
+            "5": [
+              {
+                "pid": 726538,
+                "used_mib": 484
+              }
+            ]
+          },
+          "started_at": "2026-12-25 05:01:17",
+          "ended_at": "2026-12-25 05:01:23",
+          "returncode": 1,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-25 05:01:22",
+              "gpu": 5,
+              "pid": 726538,
+              "used_mib": 10968
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t4_14b_tp4_20261225_050117.log"
+        },
+        {
+          "gpus": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp4_engine_mixed_clean2",
+          "placeholders_at_start": {
+            "5": [
+              {
+                "pid": 726538,
+                "used_mib": 484
+              }
+            ]
+          },
+          "started_at": "2026-12-25 05:02:45",
+          "ended_at": "2026-12-25 05:03:01",
+          "returncode": 1,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-25 05:03:00",
+              "gpu": 5,
+              "pid": 726538,
+              "used_mib": 8030
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t4_14b_tp4_20261225_050245.log"
+        },
+        {
+          "gpus": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp4_engine_mixed_clean2",
+          "placeholders_at_start": {
+            "5": [
+              {
+                "pid": 726538,
+                "used_mib": 484
+              }
+            ]
+          },
+          "started_at": "2026-12-25 05:04:28",
+          "ended_at": "2026-12-25 05:04:40",
+          "returncode": 1,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-25 05:04:38",
+              "gpu": 5,
+              "pid": 726538,
+              "used_mib": 5190
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t4_14b_tp4_20261225_050428.log"
+        },
+        {
+          "gpus": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp4_engine_mixed_clean2",
+          "placeholders_at_start": {
+            "5": [
+              {
+                "pid": 726538,
+                "used_mib": 484
+              }
+            ]
+          },
+          "started_at": "2026-12-25 05:06:06",
+          "ended_at": "2026-12-25 05:06:23",
+          "returncode": 1,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-25 05:06:21",
+              "gpu": 5,
+              "pid": 726538,
+              "used_mib": 7608
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t4_14b_tp4_20261225_050606.log"
+        },
+        {
+          "gpus": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp4_engine_mixed_clean2",
+          "placeholders_at_start": {
+            "5": [
+              {
+                "pid": 726538,
+                "used_mib": 484
+              }
+            ]
+          },
+          "started_at": "2026-12-25 05:07:47",
+          "ended_at": "2026-12-25 05:08:03",
+          "returncode": 1,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-25 05:08:02",
+              "gpu": 5,
+              "pid": 726538,
+              "used_mib": 9088
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t4_14b_tp4_20261225_050747.log"
+        },
+        {
+          "gpus": [
+            1,
+            2,
+            4,
+            5
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp4_engine_mixed_clean2",
+          "placeholders_at_start": {
+            "5": [
+              {
+                "pid": 726538,
+                "used_mib": 484
+              }
+            ]
+          },
+          "started_at": "2026-12-25 05:09:30",
+          "ended_at": "2026-12-25 05:09:47",
+          "returncode": 1,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-25 05:09:45",
+              "gpu": 5,
+              "pid": 726538,
+              "used_mib": 10968
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t4_14b_tp4_20261225_050930.log"
+        }
+      ],
+      "intruder_abort_retries": 7
+    },
+    "t2_14b_tp2_node": {
+      "task_id": "t2_14b_tp2_node",
+      "need_gpus": 2,
+      "topo": "same_numa",
+      "model": "Qwen2.5-14B-Instruct",
+      "status": "done",
+      "retries": 0,
+      "contaminated_retries": 0,
+      "runs": [
+        {
+          "gpus": [
+            6,
+            7
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_14b_tp2_node_engine",
+          "placeholders_at_start": {
+            "6": [
+              {
+                "pid": 3845235,
+                "used_mib": 386
+              }
+            ],
+            "7": [
+              {
+                "pid": 3847422,
+                "used_mib": 386
+              }
+            ]
+          },
+          "started_at": "2026-12-24 16:45:15",
+          "ended_at": "2026-12-24 16:45:27",
+          "returncode": 1,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-24 16:45:25",
+              "gpu": 6,
+              "pid": 3845235,
+              "used_mib": 7586
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_tp2_node_20261224_164515.log"
+        },
+        {
+          "gpus": [
+            4,
+            7
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_14b_tp2_node_engine_clean2",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-24 17:15:28",
+          "ended_at": "2026-12-24 17:31:35",
+          "returncode": -9,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-24 17:15:43",
+              "gpu": 4,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:15:43",
+              "gpu": 7,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:15:48",
+              "gpu": 4,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:15:48",
+              "gpu": 7,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:15:53",
+              "gpu": 4,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:15:53",
+              "gpu": 7,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:15:58",
+              "gpu": 4,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:15:58",
+              "gpu": 7,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:03",
+              "gpu": 4,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:03",
+              "gpu": 7,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:09",
+              "gpu": 4,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:09",
+              "gpu": 7,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:14",
+              "gpu": 4,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:14",
+              "gpu": 7,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:19",
+              "gpu": 4,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:19",
+              "gpu": 7,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:24",
+              "gpu": 4,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:24",
+              "gpu": 7,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:29",
+              "gpu": 4,
+              "pid": 3912300,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 17:16:29",
+              "gpu": 7,
+              "pid": 3912300,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_tp2_node_20261224_171528.log"
+        },
+        {
+          "gpus": [
+            4,
+            7
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_14b_tp2_node_engine_clean2",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-24 18:17:49",
+          "ended_at": "2026-12-24 18:58:10",
+          "returncode": -9,
+          "timed_out": true,
+          "contaminated": true,
+          "aborted_by_intruder": false,
+          "intruders": [
+            {
+              "time": "2026-12-24 18:19:00",
+              "gpu": 4,
+              "pid": 4035494,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:05",
+              "gpu": 4,
+              "pid": 4035494,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:05",
+              "gpu": 4,
+              "pid": 4040209,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:05",
+              "gpu": 7,
+              "pid": 4040678,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:10",
+              "gpu": 4,
+              "pid": 4035494,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:10",
+              "gpu": 4,
+              "pid": 4040209,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:10",
+              "gpu": 7,
+              "pid": 4040678,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:15",
+              "gpu": 4,
+              "pid": 4035494,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:15",
+              "gpu": 4,
+              "pid": 4040209,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:15",
+              "gpu": 7,
+              "pid": 4040678,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:21",
+              "gpu": 4,
+              "pid": 4035494,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:21",
+              "gpu": 4,
+              "pid": 4040209,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:21",
+              "gpu": 7,
+              "pid": 4040678,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:26",
+              "gpu": 4,
+              "pid": 4035494,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:26",
+              "gpu": 4,
+              "pid": 4040209,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:26",
+              "gpu": 7,
+              "pid": 4040678,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:31",
+              "gpu": 4,
+              "pid": 4035494,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:31",
+              "gpu": 4,
+              "pid": 4040209,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:31",
+              "gpu": 7,
+              "pid": 4040678,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 18:19:36",
+              "gpu": 4,
+              "pid": 4035494,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_tp2_node_20261224_181749.log"
+        },
+        {
+          "gpus": [
+            5,
+            7
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_14b_tp2_node_engine_clean2",
+          "placeholders_at_start": {
+            "5": [
+              {
+                "pid": 326217,
+                "used_mib": 386
+              }
+            ],
+            "7": [
+              {
+                "pid": 322691,
+                "used_mib": 386
+              }
+            ]
+          },
+          "started_at": "2026-12-24 21:17:38",
+          "ended_at": "2026-12-24 21:26:20",
+          "returncode": -15,
+          "timed_out": false,
+          "contaminated": false,
+          "aborted_by_intruder": false,
+          "intruders": [],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_tp2_node_20261224_211738.log"
+        },
+        {
+          "gpus": [
+            5,
+            7
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_14b_tp2_node_engine_clean2",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-24 22:16:39",
+          "ended_at": "2026-12-24 22:56:52",
+          "returncode": null,
+          "timed_out": true,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-24 22:37:35",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:37:40",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:37:45",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:37:50",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:37:55",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:00",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:05",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:10",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:15",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:20",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:25",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:30",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:35",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:41",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:46",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:51",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:38:56",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:39:01",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:39:06",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 22:39:12",
+              "gpu": 5,
+              "pid": 493630,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_tp2_node_20261224_221639.log"
+        },
+        {
+          "gpus": [
+            5,
+            7
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_14b_tp2_node_engine_clean2",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-24 23:23:48",
+          "ended_at": "2026-12-24 23:30:28",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": false,
+          "aborted_by_intruder": false,
+          "intruders": [],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_tp2_node_20261224_232348.log"
+        }
+      ],
+      "intruder_abort_retries": 1
+    },
+    "t2_14b_pd_node": {
+      "task_id": "t2_14b_pd_node",
+      "need_gpus": 2,
+      "topo": "same_numa",
+      "model": "Qwen2.5-14B-Instruct",
+      "status": "done_contaminated",
+      "retries": 0,
+      "contaminated_retries": 1,
+      "runs": [
+        {
+          "gpus": [
+            5,
+            7
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_14b_pd_1p1d_node",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-24 23:30:38",
+          "ended_at": "2026-12-24 23:40:56",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": false,
+          "intruders": [
+            {
+              "time": "2026-12-24 23:30:53",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:30:58",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:03",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:08",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:13",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:18",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:23",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:28",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:33",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:38",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:43",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:49",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:54",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:31:59",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:32:04",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:32:09",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:32:14",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:32:19",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:32:24",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:32:29",
+              "gpu": 7,
+              "pid": 610414,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_pd_node_20261224_233038.log"
+        },
+        {
+          "gpus": [
+            5,
+            7
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_14b_pd_1p1d_node_clean2",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-24 23:41:03",
+          "ended_at": "2026-12-24 23:44:26",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": false,
+          "intruders": [
+            {
+              "time": "2026-12-24 23:41:24",
+              "gpu": 5,
+              "pid": 637611,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:24",
+              "gpu": 7,
+              "pid": 637610,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:29",
+              "gpu": 5,
+              "pid": 637611,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:29",
+              "gpu": 7,
+              "pid": 637610,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:34",
+              "gpu": 5,
+              "pid": 637611,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:34",
+              "gpu": 7,
+              "pid": 637610,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:39",
+              "gpu": 5,
+              "pid": 637611,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:39",
+              "gpu": 7,
+              "pid": 637610,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:44",
+              "gpu": 5,
+              "pid": 637611,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:44",
+              "gpu": 7,
+              "pid": 637610,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:49",
+              "gpu": 5,
+              "pid": 637611,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:49",
+              "gpu": 7,
+              "pid": 637610,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:54",
+              "gpu": 5,
+              "pid": 637611,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:54",
+              "gpu": 7,
+              "pid": 637610,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:59",
+              "gpu": 5,
+              "pid": 637611,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:41:59",
+              "gpu": 7,
+              "pid": 637610,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:42:04",
+              "gpu": 5,
+              "pid": 637611,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:42:04",
+              "gpu": 7,
+              "pid": 637610,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:42:09",
+              "gpu": 5,
+              "pid": 637611,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 23:42:09",
+              "gpu": 7,
+              "pid": 637610,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_pd_node_20261224_234103.log"
+        }
+      ]
+    },
+    "t2_14b_tp2_sys": {
+      "task_id": "t2_14b_tp2_sys",
+      "need_gpus": 2,
+      "topo": "cross_numa",
+      "model": "Qwen2.5-14B-Instruct",
+      "status": "done",
+      "retries": 0,
+      "contaminated_retries": 1,
+      "runs": [
+        {
+          "gpus": [
+            1,
+            7
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp2_sys_engine",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-24 14:21:51",
+          "ended_at": "2026-12-24 14:22:12",
+          "returncode": 1,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-24 14:21:56",
+              "gpu": 7,
+              "pid": 3436029,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 14:22:01",
+              "gpu": 1,
+              "pid": 3436621,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 14:22:01",
+              "gpu": 7,
+              "pid": 3436029,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 14:22:06",
+              "gpu": 1,
+              "pid": 3436621,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 14:22:06",
+              "gpu": 7,
+              "pid": 3436029,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 14:22:11",
+              "gpu": 1,
+              "pid": 3436621,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 14:22:11",
+              "gpu": 7,
+              "pid": 3436029,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 14:22:11",
+              "gpu": 7,
+              "pid": 3436749,
+              "used_mib": 18578
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_tp2_sys_20261224_142151.log"
+        },
+        {
+          "gpus": [
+            1,
+            7
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp2_sys_engine_clean2",
+          "placeholders_at_start": {
+            "1": [
+              {
+                "pid": 3831471,
+                "used_mib": 386
+              }
+            ]
+          },
+          "started_at": "2026-12-24 16:40:10",
+          "ended_at": "2026-12-24 16:45:08",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": false,
+          "intruders": [
+            {
+              "time": "2026-12-24 16:44:18",
+              "gpu": 1,
+              "pid": 3845235,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 16:44:23",
+              "gpu": 1,
+              "pid": 3845235,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 16:44:28",
+              "gpu": 1,
+              "pid": 3845235,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 16:44:33",
+              "gpu": 1,
+              "pid": 3845235,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 16:44:38",
+              "gpu": 1,
+              "pid": 3845235,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 16:44:43",
+              "gpu": 1,
+              "pid": 3845235,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 16:44:49",
+              "gpu": 1,
+              "pid": 3845235,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 16:44:54",
+              "gpu": 1,
+              "pid": 3845235,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 16:44:59",
+              "gpu": 1,
+              "pid": 3845235,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 16:45:04",
+              "gpu": 1,
+              "pid": 3845235,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_tp2_sys_20261224_164010.log"
+        },
+        {
+          "gpus": [
+            2,
+            4
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp2_sys_engine_clean2",
+          "placeholders_at_start": {
+            "2": [
+              {
+                "pid": 219528,
+                "used_mib": 386
+              }
+            ]
+          },
+          "started_at": "2026-12-24 20:50:01",
+          "ended_at": "2026-12-24 21:17:20",
+          "returncode": -9,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-24 20:54:35",
+              "gpu": 4,
+              "pid": 279847,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:54:35",
+              "gpu": 4,
+              "pid": 279850,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:54:40",
+              "gpu": 4,
+              "pid": 279847,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:54:40",
+              "gpu": 4,
+              "pid": 279850,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:54:45",
+              "gpu": 4,
+              "pid": 279847,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:54:45",
+              "gpu": 4,
+              "pid": 279850,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:54:50",
+              "gpu": 4,
+              "pid": 279847,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:54:50",
+              "gpu": 4,
+              "pid": 279850,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:54:55",
+              "gpu": 4,
+              "pid": 279847,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:54:55",
+              "gpu": 4,
+              "pid": 279850,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:55:00",
+              "gpu": 4,
+              "pid": 279847,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:55:00",
+              "gpu": 4,
+              "pid": 279850,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:55:05",
+              "gpu": 4,
+              "pid": 279847,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:55:05",
+              "gpu": 4,
+              "pid": 279850,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:55:10",
+              "gpu": 4,
+              "pid": 279847,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:55:10",
+              "gpu": 4,
+              "pid": 279850,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:55:16",
+              "gpu": 4,
+              "pid": 279847,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:55:16",
+              "gpu": 4,
+              "pid": 279850,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:55:21",
+              "gpu": 4,
+              "pid": 279847,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 20:55:21",
+              "gpu": 4,
+              "pid": 279850,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_tp2_sys_20261224_205001.log"
+        },
+        {
+          "gpus": [
+            2,
+            4
+          ],
+          "actual_topo": "mixed_numa",
+          "tag": "4090_14b_tp2_sys_engine_clean2",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-25 04:54:01",
+          "ended_at": "2026-12-25 05:00:36",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": false,
+          "aborted_by_intruder": false,
+          "intruders": [],
+          "log": "<DATA_DIR>/results/task_logs/t2_14b_tp2_sys_20261225_045401.log"
+        }
+      ],
+      "intruder_abort_retries": 2
+    },
+    "t2_32b_tp2_node": {
+      "task_id": "t2_32b_tp2_node",
+      "need_gpus": 2,
+      "topo": "same_numa",
+      "model": "Qwen2.5-32B-Instruct",
+      "status": "done",
+      "retries": 1,
+      "contaminated_retries": 1,
+      "runs": [
+        {
+          "gpus": [
+            1,
+            2
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_32b_tp2_node_engine",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-24 07:21:12",
+          "ended_at": "2026-12-24 07:32:20",
+          "returncode": 1,
+          "timed_out": false,
+          "contaminated": true,
+          "intruders": [
+            {
+              "time": "2026-12-24 07:21:48",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:21:53",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:21:58",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:03",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:08",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:13",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:18",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:23",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:28",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:33",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:38",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:43",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:48",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:53",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:22:58",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:23:03",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:23:08",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:23:13",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:23:18",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 07:23:23",
+              "gpu": 1,
+              "pid": 2238359,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_32b_tp2_node_20261224_072112.log"
+        },
+        {
+          "gpus": [
+            6,
+            7
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_32b_tp2_node_engine_clean2",
+          "placeholders_at_start": {
+            "7": [
+              {
+                "pid": 2238359,
+                "used_mib": 484
+              }
+            ]
+          },
+          "started_at": "2026-12-24 07:45:58",
+          "ended_at": "2026-12-24 08:03:49",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": true,
+          "intruders": [
+            {
+              "time": "2026-12-24 07:46:03",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 7072
+            },
+            {
+              "time": "2026-12-24 07:46:08",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 9896
+            },
+            {
+              "time": "2026-12-24 07:46:13",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 9896
+            },
+            {
+              "time": "2026-12-24 07:46:18",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:46:24",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:46:29",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:46:34",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:46:39",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:46:44",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:46:49",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:46:55",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:47:00",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:47:05",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:47:10",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:47:15",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:47:20",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:47:25",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:47:30",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:47:35",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            },
+            {
+              "time": "2026-12-24 07:47:40",
+              "gpu": 7,
+              "pid": 2238359,
+              "used_mib": 15018
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t2_32b_tp2_node_20261224_074558.log"
+        },
+        {
+          "gpus": [
+            2,
+            3
+          ],
+          "actual_topo": "same_numa",
+          "tag": "4090_32b_tp2_node_engine_clean2",
+          "placeholders_at_start": {
+            "2": [
+              {
+                "pid": 2271357,
+                "used_mib": 386
+              }
+            ],
+            "3": [
+              {
+                "pid": 2271777,
+                "used_mib": 386
+              }
+            ]
+          },
+          "started_at": "2026-12-24 08:03:51",
+          "ended_at": "2026-12-24 08:08:44",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": false,
+          "intruders": [],
+          "log": "<DATA_DIR>/results/task_logs/t2_32b_tp2_node_20261224_080351.log"
+        }
+      ]
+    },
+    "t1_14b_tp1_engine": {
+      "task_id": "t1_14b_tp1_engine",
+      "need_gpus": 1,
+      "topo": "any",
+      "model": "Qwen2.5-14B-Instruct",
+      "status": "done_contaminated",
+      "retries": 0,
+      "contaminated_retries": 1,
+      "runs": [
+        {
+          "gpus": [
+            6
+          ],
+          "actual_topo": "single",
+          "tag": "4090_14b_tp1_engine",
+          "started_at": "2026-12-23 09:35:36",
+          "ended_at": "2026-12-23 09:50:59",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": true,
+          "intruders": [
+            {
+              "time": "2026-12-23 09:35:51",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:35:56",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:01",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:06",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:11",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:16",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:21",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:26",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:32",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:37",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:42",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:47",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:52",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:36:57",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:37:02",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:37:07",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:37:12",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:37:17",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:37:22",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            },
+            {
+              "time": "2026-12-23 09:37:27",
+              "gpu": 6,
+              "pid": 3801670,
+              "used_mib": 6932
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t1_14b_tp1_engine_20261223_093536.log"
+        },
+        {
+          "gpus": [
+            1
+          ],
+          "actual_topo": "single",
+          "tag": "4090_14b_tp1_engine_clean2",
+          "started_at": "2026-12-23 09:51:01",
+          "ended_at": "2026-12-23 10:07:12",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": true,
+          "intruders": [
+            {
+              "time": "2026-12-23 09:51:11",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:51:16",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:51:21",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:51:27",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:51:32",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:51:37",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:51:42",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:51:47",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:51:52",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:51:57",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:52:02",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:52:07",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:52:12",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:52:17",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:52:22",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:52:27",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:52:32",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:52:37",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:52:42",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-23 09:52:47",
+              "gpu": 1,
+              "pid": 3849321,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t1_14b_tp1_engine_20261223_095101.log"
+        }
+      ]
+    },
+    "t1_14b_tp1_chunked": {
+      "task_id": "t1_14b_tp1_chunked",
+      "need_gpus": 1,
+      "topo": "any",
+      "model": "Qwen2.5-14B-Instruct",
+      "status": "done",
+      "retries": 0,
+      "contaminated_retries": 1,
+      "runs": [
+        {
+          "gpus": [
+            7
+          ],
+          "actual_topo": "single",
+          "tag": "4090_14b_tp1_chunked",
+          "started_at": "2026-12-23 10:21:03",
+          "ended_at": "2026-12-23 10:22:49",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": true,
+          "intruders": [
+            {
+              "time": "2026-12-23 10:21:23",
+              "gpu": 7,
+              "pid": 3947169,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t1_14b_tp1_chunked_20261223_102103.log"
+        },
+        {
+          "gpus": [
+            7
+          ],
+          "actual_topo": "single",
+          "tag": "4090_14b_tp1_chunked_clean2",
+          "started_at": "2026-12-23 10:22:56",
+          "ended_at": "2026-12-23 10:24:27",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": false,
+          "intruders": [],
+          "log": "<DATA_DIR>/results/task_logs/t1_14b_tp1_chunked_20261223_102256.log"
+        }
+      ]
+    },
+    "t1_14b_paged_prefix": {
+      "task_id": "t1_14b_paged_prefix",
+      "need_gpus": 1,
+      "topo": "any",
+      "model": "Qwen2.5-14B-Instruct",
+      "status": "done",
+      "retries": 0,
+      "contaminated_retries": 1,
+      "runs": [
+        {
+          "gpus": [
+            7
+          ],
+          "actual_topo": "single",
+          "tag": "4090_14b_paged_prefix",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-24 15:57:18",
+          "ended_at": "2026-12-24 15:59:49",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": false,
+          "intruders": [
+            {
+              "time": "2026-12-24 15:57:23",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:57:28",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:57:33",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:57:38",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:57:43",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:57:49",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:57:54",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:57:59",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:58:04",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:58:09",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:58:14",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:58:19",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:58:24",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            },
+            {
+              "time": "2026-12-24 15:58:29",
+              "gpu": 7,
+              "pid": 3731908,
+              "used_mib": 386
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t1_14b_paged_prefix_20261224_155718.log"
+        },
+        {
+          "gpus": [
+            1
+          ],
+          "actual_topo": "single",
+          "tag": "4090_14b_paged_prefix_clean2",
+          "placeholders_at_start": {
+            "1": [
+              {
+                "pid": 3734947,
+                "used_mib": 386
+              }
+            ]
+          },
+          "started_at": "2026-12-24 15:59:51",
+          "ended_at": "2026-12-24 15:59:56",
+          "returncode": -15,
+          "timed_out": false,
+          "contaminated": true,
+          "aborted_by_intruder": true,
+          "intruders": [
+            {
+              "time": "2026-12-24 15:59:56",
+              "gpu": 1,
+              "pid": 3734947,
+              "used_mib": 12120
+            }
+          ],
+          "log": "<DATA_DIR>/results/task_logs/t1_14b_paged_prefix_20261224_155951.log"
+        },
+        {
+          "gpus": [
+            7
+          ],
+          "actual_topo": "single",
+          "tag": "4090_14b_paged_prefix_clean2",
+          "placeholders_at_start": {},
+          "started_at": "2026-12-24 16:00:18",
+          "ended_at": "2026-12-24 16:02:47",
+          "returncode": 0,
+          "timed_out": false,
+          "contaminated": false,
+          "aborted_by_intruder": false,
+          "intruders": [],
+          "log": "<DATA_DIR>/results/task_logs/t1_14b_paged_prefix_20261224_160018.log"
+        }
+      ],
+      "intruder_abort_retries": 1
+    }
+  },
+  "updated_at": "2026-12-25 05:09:47"
+}

@@ -1,0 +1,4 @@
+﻿suite,case,tp_size,kv_mode,local_kv_heads,policy,execution_mode,batch_size,chunk_size,prompt_len,output_len,dtype,repeats,ttft_p50_ms,ttft_p99_ms,tpot_p50_ms,tpot_p99_ms,short_tpot_p99_ms,throughput_tok_s,comm_ms,comm_ratio,allreduce_calls,peak_mem_mib,peak_reserved_mib,capture_ms,correctness_passed
+chunked,tp1_chunk_0,1,none,8,continuous,eager,6,0,128/2048,128/32,bfloat16,3,117.245,915.411,46.764,492.643,445.035,69.37,,,,34297.65,38578.0,,
+chunked,tp1_chunk_256,1,none,8,continuous,eager,6,256,128/2048,128/32,bfloat16,3,124.953,2265.076,51.374,159.092,158.419,62.32,,,,34303.65,39210.0,,
+chunked,tp1_chunk_512,1,none,8,continuous,eager,6,512,128/2048,128/32,bfloat16,3,103.113,1423.118,46.915,205.019,203.905,67.57,,,,34303.73,39212.0,,

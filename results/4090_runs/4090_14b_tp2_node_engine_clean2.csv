@@ -1,0 +1,5 @@
+﻿suite,case,tp_size,kv_mode,local_kv_heads,policy,execution_mode,batch_size,chunk_size,prompt_len,output_len,dtype,repeats,ttft_p50_ms,ttft_p99_ms,tpot_p50_ms,tpot_p99_ms,short_tpot_p99_ms,throughput_tok_s,comm_ms,comm_ratio,allreduce_calls,peak_mem_mib,peak_reserved_mib,capture_ms,correctness_passed
+engine,tp2_continuous_b1,2,shard,4,continuous,eager,1,0,512,128,bfloat16,2,10141.934,20455.042,51.163,73.408,,19.08,12192.555,0.2272,98304,15820.14,37122.0,,
+engine,tp2_continuous_b4,2,shard,4,continuous,eager,4,0,512,128,bfloat16,2,4257.936,8278.72,58.015,63.443,,65.48,6539.628,0.2091,49152,16359.66,37188.0,,
+engine,tp2_continuous_b8,2,shard,4,continuous,eager,8,0,512,128,bfloat16,2,5419.733,10087.35,68.236,113.698,,107.08,8292.04,0.2168,49152,17078.97,37444.0,,
+engine,tp2_continuous_b16,2,shard,4,continuous,eager,16,0,512,128,bfloat16,2,7857.558,14184.526,85.95,116.347,,163.02,8809.197,0.1753,49152,18517.92,37956.0,,
