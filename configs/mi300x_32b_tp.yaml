@@ -1,0 +1,25 @@
+# Cloud AMD MI300X (8x 192GB HBM3 / ROCm) Tensor Parallelism preset for Qwen2.5-32B-Instruct
+model: "Qwen/Qwen2.5-32B-Instruct"
+
+device: "cuda"
+dtype: "bfloat16"
+execution_mode: "eager"
+
+batch_sizes: [1, 4, 8, 16, 32]
+prompt_len: 512
+short_prompt_len: 128
+long_prompt_len: 2048
+output_len: 128
+short_output_len: 32
+
+max_input: 4096
+max_output: 512
+cache_mb: 32768
+kv_capacity: 4608
+
+chunk_sizes: [0, 256, 512]
+policies: ["continuous"]
+
+repeats: 3
+warmup: 1
+output_dir: "results"

@@ -1,0 +1,29 @@
+# Models & large binaries
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tar.gz
+*.zip
+
+# Build & compiled artifacts
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.a
+build/
+build_colab/
+CMakeFiles/
+CMakeCache.txt
+
+# Local env & archives
+.venv/
+venv/
+.env
+server_archive/
+*.log.tmp
+.DS_Store
