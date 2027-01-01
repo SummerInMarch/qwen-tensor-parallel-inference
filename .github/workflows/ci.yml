@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  tp-cpu-gloo:
+    name: Synthetic TP=2/4 Tests (CPU Gloo)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers pyyaml
+      - name: Syntax check
+        run: |
+          python - << 'EOF'
+          import py_compile
+          from pathlib import Path
+          for p in Path('.').rglob('*.py'):
+              if '.git' not in p.parts:
+                  py_compile.compile(str(p), doraise=True)
+          print("py_compile OK")
+          EOF
+      - name: Run synthetic TP=2 and TP=4 parity tests
+        env:
+          GLOO_SOCKET_IFNAME: lo
+        run: |
+          torchrun --standalone --nproc_per_node=2 tests/test_tp.py --mode synthetic
+          torchrun --standalone --nproc_per_node=4 tests/test_tp.py --mode synthetic
